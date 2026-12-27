@@ -1,0 +1,12 @@
+{
+  "readOnly": [
+    {
+      "device_id": "0123456789abcdef0123456789abcdef",
+      "reason": "The main breaker powers the entire home. Use its state for observation only."
+    },
+    {
+      "entity_id": "switch.server_power",
+      "reason": "Turning off this plug would stop the server and cut off remote access."
+    }
+  ]
+}

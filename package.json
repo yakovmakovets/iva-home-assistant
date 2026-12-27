@@ -1,0 +1,11 @@
+{
+  "name": "iva-home-assistant",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=24.2" },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "test:iva": "node --test test/iva.integration.ts"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "home-assistant",
+  "version": "0.2.0",
+  "description": "Control Home Assistant devices, edit scripts and automations, inspect traces and assess releases for your integrations.",
+  "author": { "name": "Entset" },
+  "license": "MIT",
+  "keywords": ["iva", "home-assistant", "releases", "automation"],
+  "extensions": { "sh.iva": {} }
+}

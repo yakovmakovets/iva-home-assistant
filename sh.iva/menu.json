@@ -1,0 +1,203 @@
+{
+  "$schema": "https://iva-agent.com/schemas/1.0.0/menu.schema.json",
+  "title": {
+    "ru": "Home Assistant",
+    "en": "Home Assistant"
+  },
+  "status": {
+    "command": "node",
+    "args": [
+      "sh.iva/status.ts"
+    ],
+    "timeoutMs": 15000
+  },
+  "fields": [
+    {
+      "id": "url",
+      "key": "HA_URL",
+      "label": {
+        "ru": "Адрес HA · http://127.0.0.1:8123",
+        "en": "HA base URL"
+      },
+      "target": "env",
+      "type": "text",
+      "allowEmpty": true
+    },
+    {
+      "id": "token",
+      "key": "HA_TOKEN",
+      "label": {
+        "ru": "Токен HA",
+        "en": "HA access token"
+      },
+      "target": "env",
+      "type": "secret",
+      "allowEmpty": true
+    },
+    {
+      "id": "entities",
+      "key": "HA_ENTITIES",
+      "label": {
+        "ru": "Сущности через запятую · пусто = все",
+        "en": "Entity IDs · empty = all"
+      },
+      "target": "env",
+      "type": "text",
+      "allowEmpty": true
+    },
+    {
+      "id": "actions",
+      "key": "HA_ACTIONS",
+      "label": {
+        "ru": "Разрешённые действия · пусто = никаких",
+        "en": "Allowed actions · empty = none"
+      },
+      "target": "env",
+      "type": "text",
+      "allowEmpty": true
+    },
+    {
+      "id": "history",
+      "key": "HA_HISTORY",
+      "label": {
+        "ru": "История состояний",
+        "en": "State history"
+      },
+      "target": "env",
+      "type": "toggle",
+      "onValue": "true",
+      "offValue": "false"
+    },
+    {
+      "id": "scripts",
+      "key": "HA_SCRIPTS",
+      "label": {
+        "ru": "Скрипты",
+        "en": "Scripts"
+      },
+      "target": "env",
+      "type": "select",
+      "options": [
+        {
+          "value": "off",
+          "label": {
+            "ru": "Выкл.",
+            "en": "Off"
+          }
+        },
+        {
+          "value": "read",
+          "label": {
+            "ru": "Чтение",
+            "en": "Read"
+          }
+        },
+        {
+          "value": "write",
+          "label": {
+            "ru": "Чтение, создание и правка",
+            "en": "Read, create and edit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "automations",
+      "key": "HA_AUTOMATIONS",
+      "label": {
+        "ru": "Автоматизации",
+        "en": "Automations"
+      },
+      "target": "env",
+      "type": "select",
+      "options": [
+        {
+          "value": "off",
+          "label": {
+            "ru": "Выкл.",
+            "en": "Off"
+          }
+        },
+        {
+          "value": "read",
+          "label": {
+            "ru": "Чтение",
+            "en": "Read"
+          }
+        },
+        {
+          "value": "write",
+          "label": {
+            "ru": "Чтение, создание и правка",
+            "en": "Read, create and edit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "traces",
+      "key": "HA_TRACES",
+      "label": {
+        "ru": "Трассировки",
+        "en": "Traces"
+      },
+      "target": "env",
+      "type": "toggle",
+      "onValue": "true",
+      "offValue": "false"
+    },
+    {
+      "id": "watch",
+      "key": "HA_RELEASE_WATCH",
+      "label": {
+        "ru": "Уведомления о релизах HA",
+        "en": "HA release notifications"
+      },
+      "target": "env",
+      "type": "toggle",
+      "onValue": "true",
+      "offValue": "false"
+    },
+    {
+      "id": "interval",
+      "key": "HA_RELEASE_HOURS",
+      "label": {
+        "ru": "Интервал проверки в часах",
+        "en": "Check interval in hours"
+      },
+      "target": "env",
+      "type": "select",
+      "options": [
+        {
+          "value": "6",
+          "label": "6"
+        },
+        {
+          "value": "12",
+          "label": "12"
+        },
+        {
+          "value": "24",
+          "label": "24"
+        },
+        {
+          "value": "48",
+          "label": "48"
+        }
+      ],
+      "allowEmpty": true,
+      "emptyLabel": "24"
+    },
+    {
+      "id": "priority",
+      "key": "HA_PRIORITY_INTEGRATIONS",
+      "label": {
+        "ru": "Важные интеграции через запятую",
+        "en": "Priority integration domains, comma-separated"
+      },
+      "type": "text",
+      "target": "env",
+      "allowEmpty": true
+    }
+  ]
+}

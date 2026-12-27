@@ -1,0 +1,5 @@
+{
+  "command": "node",
+  "args": ["worker.ts"],
+  "port": 8786
+}

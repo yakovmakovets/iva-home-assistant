@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+.idea/
+.env
+.env.*
+!.env.example
+*.log
+.scratch/
+*.env
+dist/
+home-assistant.config.json

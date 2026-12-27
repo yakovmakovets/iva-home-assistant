@@ -1,0 +1,9 @@
+{
+  "name": "sh.iva.home-assistant",
+  "version": "0.2.0",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "eve": { "extension": { "source": "./extension", "dist": "./dist/extension" } },
+  "peerDependencies": { "eve": "*" }
+}
